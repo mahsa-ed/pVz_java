@@ -1,0 +1,98 @@
+{
+  "sunScore": 9525,
+  "plants": [
+    {
+      "type": "PeaShooter",
+      "row": 2,
+      "col": 2,
+      "hp": 4
+    },
+    {
+      "type": "Repeater",
+      "row": 3,
+      "col": 0,
+      "hp": 4
+    },
+    {
+      "type": "SnowPea",
+      "row": 4,
+      "col": 0,
+      "hp": 4
+    }
+  ],
+  "zombies": [
+    {
+      "type": "BasicZombie",
+      "lane": 2,
+      "layoutX": 776.0,
+      "hp": 2
+    },
+    {
+      "type": "BasicZombie",
+      "lane": 0,
+      "layoutX": 824.0,
+      "hp": 5
+    }
+  ],
+  "choosedCard": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+  ],
+  "counter": 13.5,
+  "plantCardsState": [
+    {
+      "index": 0,
+      "isDisabled": false,
+      "clipWidth": 100.0,
+      "remainingTime": 5.0
+    },
+    {
+      "index": 1,
+      "isDisabled": true,
+      "clipWidth": 47.5375,
+      "remainingTime": 8.000000256787413
+    },
+    {
+      "index": 2,
+      "isDisabled": true,
+      "clipWidth": 54.96333333333333,
+      "remainingTime": 15.000000055523522
+    },
+    {
+      "index": 3,
+      "isDisabled": true,
+      "clipWidth": 42.02444444444444,
+      "remainingTime": 14.999999951587576
+    },
+    {
+      "index": 4,
+      "isDisabled": false,
+      "clipWidth": 100.0,
+      "remainingTime": 8.0
+    },
+    {
+      "index": 5,
+      "isDisabled": false,
+      "clipWidth": 100.0,
+      "remainingTime": 12.0
+    },
+    {
+      "index": 6,
+      "isDisabled": false,
+      "clipWidth": 100.0,
+      "remainingTime": 15.0
+    },
+    {
+      "index": 7,
+      "isDisabled": false,
+      "clipWidth": 100.0,
+      "remainingTime": 12.0
+    }
+  ]
+}
